@@ -7,7 +7,7 @@
 
 🔷Studying a career in Software Engineering as you read this, with a focus on AI and Robotics and also a Full-Stack aspirer/enthusiast.
 
-🔹I am currently setting up this page as you are reading most likely, expect stuff to be added in the near future, small projects and what-not, all built from scratch as a showcase of course.
+🔹Currently looking for Intership opportunities.
 
 ## 🔮**Random Facts**
 
