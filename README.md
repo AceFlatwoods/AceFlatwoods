@@ -19,7 +19,7 @@ Not much to say for now, stay tuned if you may, inquire if you desire and forget
 
 ☆⌒(≧▽​° )
 ___
-**Current activity:** Getting FreeCodeCamp's JS Certification & Finally Uploading Projects
+**Current activity:** Getting FreeCodeCamp's JS Certification & Finally Uploading Projects + Learning some CI/CD
 <img src="https://raw.githubusercontent.com/AceFlatwoods/AceFlatwoods/main/bannerBottom.svg" alt="banner" />
 <!--
 I'll leave this comment here in case I ever need to add pronouns and what not
